@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.egg-info/
+
+# 实验产物（按需调整）
+outputs/
+logs/
+checkpoints/
+data/cache/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+.agent/
